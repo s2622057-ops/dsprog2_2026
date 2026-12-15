@@ -7,7 +7,9 @@ authors = [
     { name = "s2622057-ops", email = "s2622057@stu.musashino-u.ac.jp" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "flet>=1.1.4",
+]
 
 [project.scripts]
 dsprog2-2026 = "dsprog2_2026:main"
